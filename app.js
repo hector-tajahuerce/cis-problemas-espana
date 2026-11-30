@@ -52,7 +52,6 @@
     const yr = ANOS[idx];
     $("#out-yr").textContent = String(yr);
     $("#out-hito").textContent = HITOS[yr] || "";
-    $("#rank-title").textContent = `Preocupaciones en ${yr}`;
     const sorted = [...SERIES].sort((a, b) => b.vals[idx] - a.vals[idx]);
     $("#rank-bars").innerHTML = sorted.map((s) => `
       <div class="bar-row">

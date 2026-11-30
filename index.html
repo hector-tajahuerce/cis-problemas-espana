@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>40 años de problemas en España · Barómetros del CIS (1985–2026)</title>
+  <title>40 años de problemas en España · Barómetros del CIS</title>
   <meta name="description" content="Evolución interactiva de las principales preocupaciones de la sociedad española según los barómetros del CIS desde 1985 hasta 2026.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-  <header class="cabecera">
-    <div>
+  <header class="topbar">
+    <div class="topbar-left">
       <h1>40 años de problemas en España</h1>
-      <p class="sub">Cómo han cambiado las principales preocupaciones ciudadanas según los barómetros del CIS (1985–2026)</p>
+      <span class="meta">Barómetros del CIS · 1985–2026</span>
     </div>
     <nav class="nav-top">
       <a href="https://hector-tajahuerce.github.io/portfolio/">Portfolio</a>
@@ -23,39 +23,45 @@
     </nav>
   </header>
 
-  <main class="contenedor">
-    <section class="bloque">
-      <div class="bloque-head">
-        <h2>Evolución histórica (% de menciones espontáneas)</h2>
-        <span class="meta">Respuesta múltiple (hasta 3 problemas por encuestado)</span>
+  <main class="wrap">
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2>Menciones espontáneas por tema (%)</h2>
+          <span class="meta">Respuesta múltiple · Hasta 3 problemas por encuestado</span>
+        </div>
+        <div id="toggles" class="toggles"></div>
       </div>
-      <div id="toggles" class="toggles"></div>
       <div id="chart" class="chart"></div>
       <div class="scrubber">
-        <label class="campo-fila">
-          <span>Explorar año: <strong id="out-yr">2026</strong></span>
+        <div class="scrub-head">
+          <span class="meta">Arrastra para recorrer la serie</span>
           <span class="meta" id="out-hito"></span>
-        </label>
+        </div>
         <input type="range" id="in-yr" min="0" max="15" step="1" value="15" aria-label="Seleccionar año">
       </div>
     </section>
 
-    <section class="bloque grid-2">
-      <div>
-        <h2 id="rank-title">Ranking en 2026</h2>
+    <section class="bottom-grid">
+      <div class="card">
+        <div class="year-head">
+          <strong id="out-yr" class="big-yr">2026</strong>
+          <span class="meta">Ranking de preocupaciones ese año</span>
+        </div>
         <div id="rank-bars" class="bars"></div>
       </div>
-      <div>
-        <h2>Hitos clave de la serie</h2>
-        <ul class="hitos" id="lista-hitos"></ul>
+
+      <div class="card">
+        <h2 class="rail-title">Cronología de hitos</h2>
+        <ol class="rail" id="lista-hitos"></ol>
       </div>
     </section>
 
     <footer class="pie">
-      <p>Fuente: Barómetros del Centro de Investigaciones Sociológicas (CIS), pregunta de respuesta múltiple espontánea «Principales problemas que existen actualmente en España». Valores anuales de referencia orientativos compilados a partir de la serie histórica del CIS (1985–2026).</p>
+      <p>Fuente: Barómetros del Centro de Investigaciones Sociológicas (CIS), pregunta de respuesta múltiple espontánea «Principales problemas que existen actualmente en España». Valores anuales de referencia compilados a partir de la serie histórica (1985–2026).</p>
     </footer>
   </main>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
